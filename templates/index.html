@@ -4,12 +4,12 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     
-    <meta property="og:title" content="WALLET SAVER | 실시간 스팀 핫딜 추적기">
+    <meta property="og:title" content="WALLET SAVER | 실시간 스팀 ホットディール 추적기">
     <meta property="og:description" content="지금 가장 할인율이 높은 인생 게임을 찾아보세요!">
     <meta property="og:image" content="https://images.unsplash.com/photo-1552820728-8b83bb6b773f?q=80&w=1200&auto=format&fit=crop">
     <meta property="og:type" content="website">
     
-    <title>WALLET SAVER | 실시간 스팀 핫딜</title>
+    <title>WALLET SAVER | 실시간 스팀 ホットディール</title>
     
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
@@ -32,7 +32,6 @@
         #settingsModal { transition: opacity 0.2s ease, visibility 0.2s ease; }
         #settingsModal.hidden-modal { opacity: 0; visibility: hidden; pointer-events: none; }
         
-        /* 스켈레톤 애니메이션 부드럽게 */
         @keyframes pulse-soft {
             0%, 100% { opacity: 1; }
             50% { opacity: .5; }
@@ -44,12 +43,32 @@
 
     <nav class="glass-panel sticky top-0 z-40 px-6 py-4 flex justify-between items-center shadow-inner">
         <a href="/" class="text-xl font-extrabold tracking-tight flex items-center gap-2">
-            <svg class="w-6 h-6 text-blue-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+            <svg class="w-7 h-7 text-blue-500 fill-current" viewBox="0 0 24 24">
+                <path d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+            </svg>
             WALLET SAVER
         </a>
-        <button id="openSettingsBtn" class="p-3 rounded-full hover:bg-slate-200 dark:hover:bg-zinc-800 transition">
-            <svg class="w-6 h-6 text-slate-700 dark:text-zinc-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
-        </button>
+        
+        <div class="flex items-center gap-2">
+            <a href="https://litt.ly/soe_a" target="_blank" title="후원하기" class="p-2.5 rounded-full hover:bg-slate-200 dark:hover:bg-zinc-800 transition text-slate-500 dark:text-zinc-400">
+                <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                    <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"></path>
+                </svg>
+            </a>
+
+            <a href="https://discord.gg/mTmFVzpRTy" target="_blank" title="디스코드 참가" class="p-2.5 rounded-full hover:bg-slate-200 dark:hover:bg-zinc-800 transition text-slate-500 dark:text-zinc-400">
+                <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                    <path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028 14.09 14.09 0 0 0 1.226-1.994.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.419-2.157 2.419zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.419-2.157 2.419z"></path>
+                </svg>
+            </a>
+
+            <button id="openSettingsBtn" class="p-2.5 rounded-full hover:bg-slate-200 dark:hover:bg-zinc-800 transition">
+                <svg class="w-6 h-6 text-slate-700 dark:text-zinc-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"></path>
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                </svg>
+            </button>
+        </div>
     </nav>
 
     <main class="flex-grow max-w-7xl mx-auto w-full px-6 py-10 flex flex-col items-center">
@@ -105,16 +124,13 @@
         <div id="gameGrid" class="w-full grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-7 relative z-10 antialiased">
             {% for game in games %}
             <a href="{{ game.url }}" target="_blank" class="game-card flex flex-col overflow-hidden bg-white dark:bg-[#121214] border border-slate-100 dark:border-zinc-800/80 rounded-3xl shadow-sm hover:shadow-2xl">
-                
                 <div class="relative aspect-[16/9] overflow-hidden bg-slate-100 dark:bg-zinc-900 border-b border-slate-100 dark:border-zinc-800/50 flex items-center justify-center">
                     <div id="placeholder_{{ loop.index }}" class="absolute inset-0 z-0 flex flex-col items-center justify-center bg-slate-100 dark:bg-zinc-800/50 hidden">
                         <svg class="w-16 h-16 text-slate-300 dark:text-zinc-700 mb-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
                         <div class="text-xs font-black text-slate-300 dark:text-zinc-700 tracking-widest">WALLET SAVER</div>
                     </div>
-
                     <img src="{{ game.img }}" id="image_{{ loop.index }}" class="w-full h-full object-cover relative z-10" loading="lazy" 
                          onerror="this.style.display='none'; document.getElementById('placeholder_{{ loop.index }}').classList.remove('hidden');">
-                    
                     {% if game.cut > 0 %}
                     <div class="absolute top-3.5 right-3.5 z-20 bg-blue-600 text-white px-3.5 py-1 rounded-xl text-sm font-extrabold shadow-md tracking-tight">
                         -{{ game.cut }}%
@@ -135,7 +151,6 @@
                             {% endif %}
                         </div>
                     </div>
-                    
                     <div class="flex justify-between items-end gap-2">
                         <div class="text-slate-400 dark:text-zinc-500 text-sm font-semibold hover:text-blue-500 transition-colors whitespace-nowrap">
                             스토어 ↗
@@ -176,7 +191,6 @@
         <div id="closeSettingsBg" class="absolute inset-0 bg-black/50 backdrop-blur-md"></div>
         <div class="relative bg-white dark:bg-[#18181b] w-[90%] max-w-md rounded-3xl shadow-2xl border border-slate-200 dark:border-zinc-800 p-8">
             <h2 class="text-3xl font-extrabold text-slate-900 dark:text-white mb-8">환경 설정</h2>
-            
             <div class="mb-7 flex justify-between items-center">
                 <div>
                     <div class="font-bold text-lg text-slate-800 dark:text-zinc-100 mb-1">화면 테마</div>
@@ -186,7 +200,6 @@
                     🌙 다크 모드
                 </button>
             </div>
-            
             <div class="mb-10 flex justify-between items-center">
                 <div>
                     <div class="font-bold text-lg text-slate-800 dark:text-zinc-100 mb-1">리스트 보기 모드</div>
@@ -197,7 +210,6 @@
                     <div class="w-11 h-6 bg-slate-200 peer-focus:outline-none rounded-full peer dark:bg-zinc-700 peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all dark:border-gray-600 peer-checked:bg-blue-600"></div>
                 </label>
             </div>
-
             <button id="closeSettingsBtn" class="w-full bg-blue-600 text-white font-bold py-4 rounded-full hover:bg-blue-700 transition shadow-lg">
                 확인
             </button>
@@ -205,7 +217,6 @@
     </div>
 
     <script>
-        // --- ⏳ 스켈레톤 로딩 로직 ---
         function showSkeleton() {
             const grid = document.getElementById('gameGrid');
             const skeleton = document.getElementById('skeletonGrid');
@@ -220,13 +231,9 @@
                 }
             }
         }
-        
         document.getElementById('searchForm').addEventListener('submit', showSkeleton);
-        document.querySelectorAll('.page-link').forEach(link => {
-            link.addEventListener('click', showSkeleton);
-        });
+        document.querySelectorAll('.page-link').forEach(link => { link.addEventListener('click', showSkeleton); });
 
-        // --- 기타 로직 (모달, 테마, 레이아웃, 자동완성) ---
         const modal = document.getElementById('settingsModal');
         const openBtn = document.getElementById('openSettingsBtn');
         const closeBtns = [document.getElementById('closeSettingsBtn'), document.getElementById('closeSettingsBg')];
@@ -252,7 +259,6 @@
         const layoutToggle = document.getElementById('layoutToggle');
         const gameGrid = document.getElementById('gameGrid');
         const skeletonGrid = document.getElementById('skeletonGrid');
-        
         function setLayout(isList) {
             const grids = [gameGrid, skeletonGrid];
             grids.forEach(g => {
@@ -266,16 +272,10 @@
                 }
             });
         }
-
-        if (localStorage.getItem('layout') === 'list') {
-            layoutToggle.checked = true; setLayout(true);
-        }
+        if (localStorage.getItem('layout') === 'list') { layoutToggle.checked = true; setLayout(true); }
         layoutToggle.addEventListener('change', (e) => {
-            if (e.target.checked) {
-                setLayout(true); localStorage.setItem('layout', 'list');
-            } else {
-                setLayout(false); localStorage.setItem('layout', 'grid');
-            }
+            if (e.target.checked) { setLayout(true); localStorage.setItem('layout', 'list'); }
+            else { setLayout(false); localStorage.setItem('layout', 'grid'); }
         });
 
         const searchInput = document.getElementById('searchInput');
@@ -286,7 +286,6 @@
             const val = this.value;
             autocompleteList.innerHTML = '';
             if (!val) { autocompleteList.classList.add('hidden'); return; }
-
             timeoutId = setTimeout(() => {
                 fetch(`https://www.cheapshark.com/api/1.0/games?title=${val}&limit=5`)
                     .then(response => response.json())
@@ -306,18 +305,11 @@
                                 });
                                 autocompleteList.appendChild(div);
                             });
-                        } else {
-                            autocompleteList.classList.add('hidden'); autocompleteList.classList.remove('flex');
-                        }
+                        } else { autocompleteList.classList.add('hidden'); autocompleteList.classList.remove('flex'); }
                     });
             }, 250);
         });
-
-        document.addEventListener('click', function(e) {
-            if (e.target !== searchInput) {
-                autocompleteList.classList.add('hidden'); autocompleteList.classList.remove('flex');
-            }
-        });
+        document.addEventListener('click', function(e) { if (e.target !== searchInput) { autocompleteList.classList.add('hidden'); autocompleteList.classList.remove('flex'); } });
     </script>
 </body>
 </html>
